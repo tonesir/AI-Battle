@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Playwright Browsers
+playwright-*
+
+# Chrome User Data (Sensitive)
+user_data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Duplicate folders (Windows artifact)
+AI-Battle/
+nul
